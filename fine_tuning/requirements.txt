@@ -1,0 +1,20 @@
+# fine_tuning/requirements.txt
+# Fine-tuning için gereken Python kütüphaneleri
+
+# Dataset indirme
+datasets>=2.18.0
+
+# HuggingFace ekosistemi (Colab'da zaten var, lokal için)
+transformers>=4.40.0
+accelerate>=0.27.0
+peft>=0.10.0
+trl>=0.8.6
+
+# Sayısal hesaplamalar
+torch>=2.2.0
+
+# ─── NOT ───────────────────────────────────────────
+# Unsloth Colab'da şu komutla kurulur:
+#   pip install unsloth
+# Windows'ta lokal kurulum için:
+#   irm https://unsloth.ai/install.ps1 | iex
